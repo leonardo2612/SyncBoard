@@ -1,0 +1,27 @@
+{
+    "name": "syncboard",
+    "version": "1.0.0",
+    "description": "Lienzo colaborativo en tiempo real (lluvia de ideas) con Node.js, WebSocket y RxJS",
+    "type": "module",
+    "main": "src/server/server.js",
+    "scripts": {
+        "start": "node src/server/server.js",
+        "dev": "node --watch src/server/server.js",
+        "test": "node --test"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "keywords": [
+        "websocket",
+        "rxjs",
+        "programacion-funcional",
+        "fcis"
+    ],
+    "license": "MIT",
+    "dependencies": {
+        "express": "^5.3.0",
+        "rxjs": "^7.8.2",
+        "ws": "^8.23.1"
+    }
+}
