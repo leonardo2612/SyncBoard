@@ -225,9 +225,11 @@ COLORS.forEach((c) => {
     $('colors').appendChild(b);
 });
 
-$('new-room-btn').addEventListener('click', () => {
+const randomRoom = () => {
     $('room-input').value = Math.random().toString(36).slice(2, 8).toUpperCase();
-});
+};
+$('new-room-btn').addEventListener('click', randomRoom);
+$('private-room-btn').addEventListener('click', randomRoom);
 
 $('join-form').addEventListener('submit', (ev) => {
     ev.preventDefault();

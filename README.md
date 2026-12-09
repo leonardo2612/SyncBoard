@@ -54,7 +54,7 @@ Los cursores **no pasan por el `scan`**, así que limitarlos nunca descarta oper
 Requisitos: Node.js 18 o superior y Git.
  
 ```powershell
-git clone https://github.com/USUARIO/SyncBoard.git
+git clone https://github.com/leonardo2612/SyncBoard.git
 cd SyncBoard
 npm install
 npm test        # pruebas del núcleo funcional
