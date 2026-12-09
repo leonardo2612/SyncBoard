@@ -140,7 +140,7 @@ Capturas en `docs/evidencias/`.
  
 ## Video demostrativo
  
-Enlace: **(pegar aquí el enlace de YouTube/Drive, 3 a 5 minutos)**
+Enlace: **https://youtu.be/wBYciqaprAk**
  
 ## Declaración de uso de IA
  
