@@ -129,12 +129,12 @@ Se comparte la URL `https://xxxx.trycloudflare.com`. La interfaz y el WebSocket 
  
 | # | Prueba | Dispositivos | Resultado esperado | Resultado obtenido |
 |---|---|---|---|---|
-| 1 | Entrar a la misma sala por el túnel desde varios dispositivos | Laptop Leonardo, laptop Derek y un celular | Todos aparecen en "Conectados" | ✅ / ❌ |
-| 2 | Edición simultánea (dibujar y crear notas) | 2-3 | Todos ven los cambios sin recargar | |
-| 3 | Aislamiento: uno entra a otra sala | 2 salas | Los cambios no cruzan de sala | |
-| 4 | Conflicto: dos editan la misma nota a la vez | 2 | Aviso rojo, historial marca "sobrescribió a…" | |
-| 5 | Reconexión: botón "Simular caída" o apagar wifi | 1 | Vuelve a "En línea" y recibe el estado vigente | |
-| 6 | Mensaje inválido / sala inválida | 1 | Error explícito, el servidor no se cae | |
+| 1 | Entrar a la misma sala por el túnel desde varios dispositivos | Laptop Leonardo, laptop Derek y un celular | Todos aparecen en "Conectados" | ✅ |
+| 2 | Edición simultánea (dibujar y crear notas) | 2-3 | Todos ven los cambios sin recargar | ✅ |
+| 3 | Aislamiento: uno entra a otra sala | 2 salas | Los cambios no cruzan de sala | ✅ |
+| 4 | Conflicto: dos editan la misma nota a la vez | 2 | Aviso rojo, historial marca "sobrescribió a…" | ✅ |
+| 5 | Reconexión: botón "Simular caída" o apagar wifi | 1 | Vuelve a "En línea" y recibe el estado vigente | ✅ |
+| 6 | Mensaje inválido / sala inválida | 1 | Error explícito, el servidor no se cae | ✅ |
  
 Capturas en `docs/evidencias/`.
  
